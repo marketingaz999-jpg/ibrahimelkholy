@@ -33,6 +33,10 @@ nav a:hover{color:var(--gold2)}
 .h-soc a:hover{color:var(--gold);border-color:var(--gold)}
 .h-soc .wa-btn{background:var(--wa);color:#fff;padding:11px 24px;border-radius:40px;font-size:14px;font-weight:500;border:0}
 .h-soc .wa-btn:hover{background:#18964C;color:#fff}
+.h-soc .see-work{display:inline-flex;align-items:center;gap:7px}
+.sw-arrow{color:var(--gold);animation:swNudge 1.8s ease-in-out infinite}
+@keyframes swNudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media(prefers-reduced-motion:reduce){.sw-arrow{animation:none}}
 .h-pic{justify-self:center;position:relative;width:min(290px,70%)}
 .h-pic img{border-radius:34px;box-shadow:0 50px 120px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08);transform:rotate(-3deg)}
 .h-pic .tag{position:absolute;background:rgba(11,16,24,.86);backdrop-filter:blur(8px);border:1px solid rgba(201,162,126,.35);border-radius:16px;padding:12px 18px;font-size:12px;color:var(--mute);line-height:1.5}
